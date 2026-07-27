@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07110f" />
+    <title>Roundview — 공간을 그대로 공유하세요</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <main>
+      <nav>
+        <a class="brand" href="#" aria-label="Roundview 홈"><span class="brand-mark">R</span><span>roundview</span></a>
+        <div class="nav-links"><a href="#features">기능</a><a href="#how">이용 방법</a><a href="#examples">둘러보기</a></div>
+        <button class="nav-upload" data-upload>파노라마 올리기 <span>↗</span></button>
+      </nav>
+
+      <section class="hero">
+        <div class="eyebrow"><span></span> YOUR SPACE, EVERY ANGLE</div>
+        <h1>당신의 공간을<br><em>한눈에, 생생하게.</em></h1>
+        <p>360° 파노라마 이미지를 올리고, 특별한 순간과 공간을<br class="desktop"> 링크 하나로 누구에게나 공유하세요.</p>
+        <div class="hero-actions">
+          <button class="primary" data-upload>무료로 시작하기 <span>↗</span></button>
+          <a href="#viewer" class="watch"><span class="play">▶</span> 샘플 둘러보기</a>
+        </div>
+        <div class="proof"><div class="avatars"><i>JM</i><i>SH</i><i>YK</i></div><span><b>12,000+</b>개의 공간이<br>Roundview와 함께하고 있어요</span></div>
+      </section>
+
+      <section class="viewer-wrap" id="viewer">
+        <div class="viewer" id="panorama" role="img" aria-label="숲속 오두막 파노라마 샘플">
+          <div class="scene" id="scene"></div>
+          <div class="viewer-top"><span class="live-dot"></span><span id="viewerTitle">FOREST CABIN · JEJU</span><button class="more">•••</button></div>
+          <div class="drag-hint" id="dragHint"><span>↔</span> 드래그해서 둘러보세요</div>
+          <div class="viewer-controls"><button id="minus" aria-label="축소">−</button><span></span><button id="plus" aria-label="확대">＋</button><button id="full" aria-label="전체 화면">⛶</button></div>
+          <div class="compass">N<div></div></div>
+        </div>
+        <div class="floating-card"><span>01</span><div><b>어디에서나 간편하게</b><p>이미지를 올리기만 하면<br>나만의 360° 뷰가 완성됩니다.</p></div></div>
+      </section>
+
+      <section class="steps" id="how">
+        <div><small>SIMPLE & SEAMLESS</small><h2>공간을 공유하는<br>가장 쉬운 방법.</h2></div>
+        <ol>
+          <li><span>01</span><div><b>파노라마 업로드</b><p>JPG, PNG 형식의 360° 이미지를<br>간편하게 업로드하세요.</p></div></li>
+          <li><span>02</span><div><b>자동 변환</b><p>별도의 설정 없이 인터랙티브 뷰어로<br>빠르게 변환해 드려요.</p></div></li>
+          <li><span>03</span><div><b>링크로 공유</b><p>생성된 URL을 복사해 누구에게나<br>생생한 공간을 보여주세요.</p></div></li>
+        </ol>
+      </section>
+
+      <section class="features" id="features"><article><span>∞</span><b>자유로운 360° 탐색</b><p>마우스와 터치로 공간의 모든 방향을<br>부드럽게 둘러볼 수 있어요.</p></article><article><span>⌁</span><b>선명한 고화질</b><p>원본의 디테일을 놓치지 않는<br>고해상도 뷰를 제공합니다.</p></article><article><span>↗</span><b>빠른 링크 공유</b><p>앱 설치 없이 URL 하나로<br>어디서든 바로 감상할 수 있어요.</p></article></section>
+
+      <footer><a class="brand" href="#"><span class="brand-mark">R</span><span>roundview</span></a><p>당신이 머문 공간을, 오래도록.</p><span>© 2026 ROUNDVIEW</span></footer>
+    </main>
+    <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp" hidden>
+    <div class="toast" id="toast">파노라마가 준비되었어요</div>
+    <script type="module" src="/src.js"></script>
+  </body>
+</html>
